@@ -76,3 +76,6 @@ python tests/test_locker.py        # encrypt/decrypt round-trip, non-plaintext
   then re-enroll.
 - Full reset: delete `known_faces.json` and `lockers/`.
 - `venv/` can be deleted and recreated from `requirements.txt`.
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
